@@ -1,0 +1,30 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Secrets & Environment variables
+*.env
+*.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Node / JS dependencies and build artifacts
+node_modules/
+dist/
+build/
+.cache/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Temporary / scratch files
+tmp/
+scratch/
+*.log
