@@ -6,6 +6,7 @@ Thumbs.db
 *.env
 *.env.*
 !.env.example
+!skills/gstack/capy/support.env
 secrets/
 *.pem
 *.key
@@ -13,6 +14,7 @@ secrets/
 # Node / JS dependencies and build artifacts
 node_modules/
 dist/
+!skills/gstack/lib/diagram-render/dist/
 build/
 .cache/
 
